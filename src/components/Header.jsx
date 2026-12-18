@@ -21,7 +21,6 @@ export default function Header() {
           {LINKS.map(([href, label]) => (
             <a key={href} href={href} onClick={close}>{label}</a>
           ))}
-          <a className="btn" href="tel:+359897617494" onClick={close}>Обадете се: 089 761 7494</a>
         </nav>
       </div>
     </header>
