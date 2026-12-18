@@ -427,6 +427,9 @@ footer .wrap {
 }
 
 @media (max-width:860px) {
+  .desktop-cta {
+    display:none;
+  }
   .wrap {
     padding:0 20px;
   }
