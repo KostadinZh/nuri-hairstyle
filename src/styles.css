@@ -427,9 +427,6 @@ footer .wrap {
 }
 
 @media (max-width:860px) {
-  .desktop-cta {
-    display:none;
-  }
   .wrap {
     padding:0 20px;
   }
@@ -477,9 +474,6 @@ footer .wrap {
   .hero p {
     font-size:1.1rem;
     margin:18px 0 26px;
-  }
-  .cta .ghost {
-    display:none;
   }
   .cta .btn {
     width:100%;

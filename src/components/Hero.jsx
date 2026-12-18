@@ -15,7 +15,7 @@ export default function Hero() {
           </div>
           <h1>Фризьорски салон в Асеновград</h1>
           <p>Подстригване, боя и прически, съобразени с вашата коса и с вашия ден.</p>
-          <div className="cta desktop-cta">
+          <div className="cta">
             <a className="btn ghost" href={MAPS_URL} target="_blank" rel="noopener noreferrer">Вижте ни на картата</a>
           </div>
         </div>
